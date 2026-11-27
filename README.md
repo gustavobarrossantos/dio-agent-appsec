@@ -59,19 +59,12 @@ Entre as ideias de evolução, escolhi **fazer a análise sair sempre no mesmo f
 
 ## Evidências
 
-As evidências visuais ainda não foram adicionadas. Elas serão incluídas posteriormente.
+As evidências visuais do projeto estão disponíveis na pasta [evidencias/](evidencias/), incluindo:
 
-Saída do teste automatizado:
-
-```
-[app_vulneravel.py]
-  injeção é bloqueada:      VULNERÁVEL - entrou como admin
-[app_corrigido.py]
-  injeção é bloqueada:      OK
-
-Resultado: SQL Injection mitigado na versão corrigida.
-```
-
+- Inicialização do Hermes.
+- Análise da vulnerabilidade SQL Injection.
+- Relatório de impacto, probabilidade e severidade.
+- Execução dos testes automatizados e validação da correção.
 ## Ética
 
 Todos os testes usam apenas código próprio e ambiente de laboratório. A skill instrui o agente a recusar análises de sistemas de terceiros sem autorização.
