@@ -34,8 +34,9 @@ Por isso o agente agora:
 1. Instale o Hermes seguindo a documentação indicada no README do repositório base.
 2. Clone este repositório:
    ```bash
-   git clone https://github.com/guugub28-hue/dio-agent-appsec.git
-   cd dio-agent-appsec
+git clone https://github.com/guugub28-hue/dio-agent-appsec.git
+cd dio-agent-appsec
+  
    ```
 3. **Abra o terminal na pasta do projeto** e rode `hermes`. Aberto em outra pasta, ele não encontra o `AGENTS.md` nem as skills.
 4. Teste com o app vulnerável:
