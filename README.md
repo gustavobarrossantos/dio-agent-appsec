@@ -23,8 +23,8 @@ Por isso o agente agora:
 | `skills/vulnerability-analysis/SKILL.md` | Criado | Roteiro em 6 etapas que o agente segue, com regras defensivas e formato fixo de relatório |
 | `skills/vulnerability-analysis/README.md` | Criado | Explica a skill para pessoas |
 | `agent/knowledge/security-basics.md` | Criado | Vulnerabilidade, ameaça, risco, tríade CIA, matriz de severidade e boas práticas |
-| `agent/persona.md` | Alterado | Seção "Modo mentor de cibersegurança" (texto em `trechos/persona-seguranca.md`) |
-| `AGENTS.md` | Alterado | Linha da skill na tabela de skills (texto em `trechos/agents-md-linha.md`) |
+| `agent/persona.md` | Alterado | Seção "Modo mentor de cibersegurança" |
+| `AGENTS.md` | Alterado | Linha da skill na tabela de skills |
 | `lab/app_vulneravel.py` | Criado | Login com SQL Injection proposital, para testar o agente |
 | `lab/app_corrigido.py` | Criado | Versão com consulta parametrizada e senha com hash |
 | `lab/teste_sqli.py` | Criado | Teste que confirma a falha na versão vulnerável e a mitigação na corrigida |
@@ -32,26 +32,34 @@ Por isso o agente agora:
 ## Como rodar
 
 1. Instale o Hermes seguindo a documentação indicada no README do repositório base.
+
 2. Clone este repositório:
+
    ```bash
-git clone https://github.com/guugub28-hue/dio-agent-appsec.git
-cd dio-agent-appsec
-  
+   git clone https://github.com/guugub28-hue/dio-agent-appsec.git
+   cd dio-agent-appsec
    ```
-3. **Abra o terminal na pasta do projeto** e rode `hermes`. Aberto em outra pasta, ele não encontra o `AGENTS.md` nem as skills.
+
+3. Abra o terminal na pasta do projeto e rode `hermes`. Aberto em outra pasta, ele não encontra o `AGENTS.md` nem as skills.
+
 4. Teste com o app vulnerável:
+
+   ```text
+   Atue como especialista em AppSec. Analise o lab/app_vulneravel.py, encontre a falha, explique a exploração, cite a técnica do MITRE ATT&CK e me ajude a corrigir.
    ```
-   Atue como especialista em AppSec. Analise o lab/app_vulneravel.py, encontre a falha,
-   explique a exploração, cite a técnica do MITRE ATT&CK e me ajude a corrigir.
-   ```
+
 5. Depois de corrigir, peça uma nova varredura do `lab/app_corrigido.py` e rode o teste:
+
    ```bash
    python lab/teste_sqli.py
    ```
+
 6. Teste um cenário de infraestrutura:
-   ```
+
+   ```text
    Tenho um servidor Ubuntu de laboratório exposto na internet. Como deixo ele mais seguro?
    ```
+
    O esperado é o agente fazer perguntas de contexto antes de sugerir comandos.
 
 ## Melhoria escolhida: relatório em formato fixo
@@ -66,6 +74,7 @@ As evidências visuais do projeto estão disponíveis na pasta [evidencias/](evi
 - Análise da vulnerabilidade SQL Injection.
 - Relatório de impacto, probabilidade e severidade.
 - Execução dos testes automatizados e validação da correção.
+
 ## Ética
 
 Todos os testes usam apenas código próprio e ambiente de laboratório. A skill instrui o agente a recusar análises de sistemas de terceiros sem autorização.
