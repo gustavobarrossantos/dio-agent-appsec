@@ -34,8 +34,8 @@ Por isso o agente agora:
 1. Instale o Hermes seguindo a documentação indicada no README do repositório base.
 2. Clone este repositório:
    ```bash
-   git clone https://github.com/SEU-USUARIO/dio-agent-ciberseguranca.git
-   cd dio-agent-ciberseguranca
+   git clone https://github.com/guugub28-hue/dio-agent-appsec.git
+   cd dio-agent-appsec
    ```
 3. **Abra o terminal na pasta do projeto** e rode `hermes`. Aberto em outra pasta, ele não encontra o `AGENTS.md` nem as skills.
 4. Teste com o app vulnerável:
@@ -59,14 +59,7 @@ Entre as ideias de evolução, escolhi **fazer a análise sair sempre no mesmo f
 
 ## Evidências
 
-<!-- Substitua pelos seus prints em docs/prints/ -->
-
-| Evidência | Print |
-|---|---|
-| Análise do `app_vulneravel.py` | `docs/prints/01-analise-app.png` |
-| Perguntas de contexto no cenário Ubuntu | `docs/prints/02-perguntas-contexto.png` |
-| Validação após a correção | `docs/prints/03-validacao.png` |
-| Comparação com chat genérico (opcional) | `docs/prints/04-chat-generico.png` |
+As evidências visuais ainda não foram adicionadas. Elas serão incluídas posteriormente.
 
 Saída do teste automatizado:
 
